@@ -55,6 +55,7 @@ const html = `<!doctype html>
 <meta property="og:title" content="${title}">
 <meta property="og:description" content="${description}">
 <meta property="og:url" content="${SITE_URL}">
+<meta name="google-site-verification" content="_qmdFosL4t1gVRsZtLhC0yKqQuNxY2tWHV9RLZJ1M3s" />
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Awesome ATS Resume">
 <meta name="twitter:card" content="summary">
